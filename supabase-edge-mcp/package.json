@@ -1,0 +1,30 @@
+{
+  "name": "supabase-edge-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Supabase Edge Functions",
+  "main": "dist/index.js",
+  "bin": {
+    "supabase-edge-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "supabase",
+    "edge-functions"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
